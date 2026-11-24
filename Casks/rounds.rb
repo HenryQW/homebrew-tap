@@ -1,8 +1,8 @@
 # The cask for HenryQW/homebrew-tap. The release workflow fills in the version and the SHA-256 and commits it to the tap
 # as Casks/rounds.rb.
 cask "rounds" do
-  version "0.1.4"
-  sha256 "711b20ecc265e1cd0c5b262259e89567b242f0759ccec7d9f02dd45bb5ac936a"
+  version "0.1.5"
+  sha256 "6c69568caa3fab0202ee0668abaacfff762fc18bb9f722237dd827f9f2569e83"
 
   url "https://github.com/HenryQW/rounds/releases/download/v#{version}/Rounds.dmg"
   name "Rounds"
@@ -27,7 +27,7 @@ cask "rounds" do
   ]
 
   caveats <<~EOS
-    Before you uninstall Rounds, click Remove Hooks in Settings > Sources, for Claude Code and Codex.
+    Before you uninstall Rounds, click Remove Hooks in Settings > Agents, for Claude Code and Codex.
     The hooks run a helper inside Rounds.app.
   EOS
 end
